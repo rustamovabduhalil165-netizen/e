@@ -1,0 +1,30 @@
+.ota{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.bola{
+    height: 140px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: red;
+    color: blue;
+    text-align: center;
+}
+.ona{
+    display: flex;
+    gap: 20px;
+    justify-content: end;
+}
+.bolaa{
+    height: 140px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: red;
+    color: blue;
+    text-align: center;
+}
+h1{
+    background-color: yellow;
+    text-align: center;
+}
